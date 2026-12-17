@@ -1,6 +1,7 @@
 # MediBloom 🌸: PubMedQA yes / no / maybe
 
 # The app link : 
+  https://pubmedapp-grpo-epuqg3vkpwbzbuo27l8v4f.streamlit.app/
 
 Task: 
 
@@ -31,7 +32,8 @@ Always-majority: 0.5866666666666667
 Trained predictions: Counter({'yes': 129, 'no': 21})
 
 
-Model: https://huggingface.co/wiesy/qwen-pubmedqa-grpo
+our Model on hugging face : https://huggingface.co/wiesy/qwen-pubmedqa-grpo
+
 
 ## Run the app
 
